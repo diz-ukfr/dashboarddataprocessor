@@ -30,7 +30,7 @@
   </parent>
   <groupId>de.ukbonn.mwtek</groupId>
   <artifactId>dashboarddataprocessor</artifactId>
-  <version>0.5.7+update.10</version>
+  <version>0.5.7+update.10-UKFR</version>
   <name>dashboard-data-processor</name>
   <description>MII-FHIR-to-NUM-Dashboard-Processor</description>
   <properties>
@@ -185,18 +185,18 @@
         </plugin>
     </plugins>
   </build>
+    <!--
   <distributionManagement>
     <repository>
       <id>gitlab-maven-deploy</id>
       <name>MWTek GitLab Maven Repo</name>
-      <!--suppress UnresolvedMavenProperty -->
       <url>${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/maven</url>
     </repository>
     <snapshotRepository>
       <id>gitlab-maven-deploy</id>
       <name>MWTek GitLab Maven Repo</name>
-      <!--suppress UnresolvedMavenProperty -->
       <url>${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/maven</url>
     </snapshotRepository>
   </distributionManagement>
+  -->
 </project>
